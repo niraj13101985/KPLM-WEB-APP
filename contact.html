@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | KPLM Solutions Pvt Ltd</title>
+<meta name="description" content="Contact KPLM Solutions Pvt Ltd for 3DEXPERIENCE PLM consulting.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav"><div class="container nav-in">
+  <a href="index.html" class="brand"><img src="assets/logo.svg" alt="KPLM logo"><span>KPLM <b>Solutions</b></span></a>
+  <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('open')">&#9776;</button>
+  <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="solutions.html">Solutions</a><a href="customers.html">Customers</a><a href="support.html">Support</a><a href="contact.html" class="active">Contact</a><a href="submit-query.html" class="btn small">Submit Query</a></nav>
+</div></header>
+
+<section class="page-hero"><div class="container"><h1>Contact Us</h1><p>We would like to hear from you.</p></div></section>
+
+<section class="section"><div class="container two">
+  <div>
+    <h2>Get in touch</h2>
+    <div class="info-card"><b>Email</b><a href="mailto:info@kplmsolutions.com">info@kplmsolutions.com</a></div>
+    <div class="info-card"><b>Phone</b><a href="tel:+919886174137">+91 - 9886174137</a></div>
+    <div class="info-card"><b>Address</b>KPLM Solutions Pvt Ltd,<br>Syn 142/6, Sriven Exotica,<br>Ground Floor #G5, MM Layout,<br>Subhas Nagar, Manipal County Road,<br>Singsandra, Bangalore - 560068</div>
+    <div class="info-card"><b>Business hours</b>Monday to Friday, 9:00 AM to 6:00 PM IST</div>
+    <p>For detailed project requirements, please use the <a href="submit-query.html">Submit Query</a> form.</p>
+  </div>
+  <form class="ajax" action="contact.php" method="post">
+    <input type="hidden" name="form_type" value="Contact page">
+    <input name="name" placeholder="Full name *" required>
+    <input type="email" name="email" placeholder="Email *" required>
+    <input name="phone" placeholder="Phone">
+    <textarea name="message" rows="5" placeholder="Your message *" required></textarea>
+    <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off">
+    <button class="btn" type="submit">Send Message</button>
+    <p class="status" role="status"></p>
+  </form>
+</div></section>
+
+<footer><div class="container foot"><span>&copy; <span id="yr"></span> KPLM Solutions Pvt Ltd. All rights reserved.</span><span>3DEXPERIENCE is a trademark of Dassault Systèmes.</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
